@@ -6,11 +6,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo ubuntu-ok
-  windows:
-    runs-on: windows-latest
+  maclatest:
+    runs-on: macos-latest
     steps:
-      - run: echo windows-ok
-  mac:
-    runs-on: macos-14
+      - run: sw_vers
+  mac15:
+    runs-on: macos-15
     steps:
       - run: sw_vers
