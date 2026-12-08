@@ -2,9 +2,15 @@ name: probe
 on:
   workflow_dispatch:
 jobs:
+  ubuntu:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ubuntu-ok
+  windows:
+    runs-on: windows-latest
+    steps:
+      - run: echo windows-ok
   mac:
     runs-on: macos-14
     steps:
-      - run: |
-          sw_vers
-          xcodebuild -version
+      - run: sw_vers
